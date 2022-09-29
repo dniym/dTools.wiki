@@ -1,15 +1,15 @@
 
 # dNiym's Toolkit <BR>
-#General:  #General config options<BR>
+
 <BR>
-<H3>#THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H3>
+<H3>THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H3>
 General:<BR>  
   SpawnWorldName: spawn          # -should be whatever world you wish to use as a spawn world for the players<BR>
   NetherWorld: Main2019_nether   # -should be the nether world <BR>
   MaxLegalY: 127                 #  Maximum Y height allowed for building (will need to change in 1.19)<BR>
   MainWorldName: main2019        # should be the main play world for the players.<BR>
 <BR>
-#THE FOLLOWING SETTINGS ARE OPTIONAL AND DO NOT NEED TO BE SET FOR dTools TO LOAD!
+<h3>THE FOLLOWING SETTINGS ARE OPTIONAL AND DO NOT NEED TO BE SET FOR dTools TO LOAD!</h3>
 <BR>
   EnableRandomSpawn: true        #  Turns on the random teleport portal uses the values below to generate locations.<BR>
   MinX: -19998                   #                 - The minimum X from the world origin 0,0,0 the portal will use.<BR>
