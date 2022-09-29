@@ -17,14 +17,14 @@ General:<BR>
   MaxX: 19998                    #                 - The maximum X from the world origin 0,0,0 the portal will use.<BR>
   MaxZ: 19998                    #                 - The maximum Z from the world origin 0,0,0 the portal will use.<BR>
   PortalRegion: randportal       #                 - the name of the region used for the portal, any player that enters this region<BR>
-                                 #                 - will be teleported to a random location in <MainWorldName><BR>
+                                 #                 - will be teleported to a random location in {MainWorldName}<BR>
 <BR>
-  EnableEndPit: true             #  Turns on the random teleport portal for the <MainWorldName>+The_End<BR>
+  EnableEndPit: true             #  Turns on the random teleport portal for the {MainWorldName}+The_End<BR>
   EndGateOffset: 0,69,0          #                 - Most end gates spawn at Y level 69 usually 0,69,0 is fine for this setting<BR>
   EndPitPortalRegion: end_pit    #                 - The name of the region players walk into to trigger the pit.<BR>
   EndPitCenter: 23,64,14         #                 - center point of where the particle effects for the pit will happen.<BR>
   EndPitItem: ENDER_EYE          #                 - Item players must have in their inventory to use the end pit.<BR>
-  EndPitPrice: 3                 #                 - quantity of <EndPitItem> a player must have to activate the pit.<BR>
+  EndPitPrice: 3                 #                 - quantity of {EndPitItem} a player must have to activate the pit.<BR>
   EndMaxX: 50                    #                 - maximum distance on the X axis to look for valid spawn points.<BR>
   EndMaxZ: 50                    #                 - maximum distance on the Z axis to look for valid spawn points.<BR>
                                  #                 - try to avoid making the EndMaxX / EndMaxZ any larger than needed.<BR>
