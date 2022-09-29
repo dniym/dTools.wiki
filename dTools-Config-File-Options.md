@@ -2,7 +2,7 @@
 # dNiym's Toolkit <BR>
 #General:  #General config options<BR>
 <BR>
-<H1>#THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H1>
+<H3>#THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H3>
 General:<BR>  
   SpawnWorldName: spawn          # -should be whatever world you wish to use as a spawn world for the players<BR>
   NetherWorld: Main2019_nether   # -should be the nether world <BR>
