@@ -4,3 +4,5 @@ Welcome to the dTools wiki!  If you're here you're probably mega staff wondering
 
 [Configuration Options](github.com/dniym/dTools/wiki/config)<BR>
 
+[/deathlog command info](https://github.com/dniym/MegaLogger/wiki)<BR>
+
