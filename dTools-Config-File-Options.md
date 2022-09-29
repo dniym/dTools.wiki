@@ -1,6 +1,6 @@
 
 # dNiym's Toolkit <BR>
-
+<PRE>
 <BR>
 <H3>THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H3>
 General:<BR>  
@@ -53,5 +53,5 @@ Arenas:<BR>
     AllowItems: true             #OPTIONAL - specify if items are allowed in the arenas (defaults to false)<BR>
     Tutorial: true               #OPTIONAL - for tutorial arenas, disables random spawns into the arena (default to false)<BR>
     MobCap: 10                   #OPTIONAL - limits the number of mob spawns inside an arena to the specified number.<BR>
-    
+   </PRE> 
  
