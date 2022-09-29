@@ -1,4 +1,5 @@
-`# dNiym's Toolkit
+`
+# dNiym's Toolkit
 #General:  #General config options
 
 General:
@@ -49,6 +50,5 @@ Arenas:
     AllowItems: true             #OPTIONAL - specify if items are allowed in the arenas (defaults to false)
     Tutorial: true               #OPTIONAL - for tutorial arenas, disables random spawns into the arena (default to false)
     MobCap: 10                   #OPTIONAL - limits the number of mob spawns inside an arena to the specified number.
-    
+`    
  
-`
