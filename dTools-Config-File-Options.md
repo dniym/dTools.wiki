@@ -9,7 +9,7 @@ General:<BR>
   MaxLegalY: 127                 #  Maximum Y height allowed for building (will need to change in 1.19)<BR>
   MainWorldName: main2019        # should be the main play world for the players.<BR>
 <BR>
-<h3>THE FOLLOWING SETTINGS ARE OPTIONAL AND DO NOT NEED TO BE SET FOR dTools TO LOAD!</h3>
+<h3>THE FOLLOWING SETTINGS ARE OPTIONAL AND DO NOT NEED TO BE SET</h3>
 <BR>
   EnableRandomSpawn: true        #  Turns on the random teleport portal uses the values below to generate locations.<BR>
   MinX: -19998                   #                 - The minimum X from the world origin 0,0,0 the portal will use.<BR>
