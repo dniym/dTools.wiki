@@ -2,7 +2,8 @@
 # dNiym's Toolkit <BR>
 #General:  #General config options<BR>
 <BR>
-General:<BR>  #THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!
+<H2>#THE FOLLOWING ITEMS ARE REQUIRED FOR dTools TO LOAD!</H2><BR>
+General:<BR>  
   SpawnWorldName: spawn          # -should be whatever world you wish to use as a spawn world for the players<BR>
   NetherWorld: Main2019_nether   # -should be the nether world <BR>
   MaxLegalY: 127                 #  Maximum Y height allowed for building (will need to change in 1.19)<BR>
