@@ -39,6 +39,7 @@ General:<BR>
   CombatLogTimeSeconds: 15       #                 - how long a player must go without taking/giving damage before combat log expires<BR>
   CombatLogBlockCmds: home,back,tp,tpaccept,tpa,tpahere,disguise,blockdisguise,pet,god,gamemode,vanish,heal,repair,enchant,kill,kick,ban,mute<BR>
                                  #specific commands to block while a player is combat logged (auto searches for command aliases)<BR>
+  DisableRegenNerf: true         #disables the regen nerf that occurs when players are combat tagged
 <BR>
   #Days To Map Reset   (please don't mess with these unless you're dNiym they will clear all players homes/back/faction once the date expires)<BR>
   ResetDateMS: 1470024000000   <BR>
